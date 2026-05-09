@@ -20,5 +20,5 @@ previzualización del resultado de la corrección para la verificación propia e
 ## Requisitos
 
 - Java 17+
- o
 - OpenJDK Platform binary (recomendable)
+- Eclipse Adoptium Temurin
